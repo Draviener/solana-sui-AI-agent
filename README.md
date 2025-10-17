@@ -72,8 +72,4 @@ This repo includes only Frontend part due to the security concerns.
 If you have any questions or want the whole product including Backend part, please feel free to contact us to below contacts.
 
 
-# 👨‍💻 Author
-### 📞 Telegram: [0xOpsDev](https://t.me/its0xopsdev)   
-https://t.me/its0xopsdev
 
-Let me know if you'd like to tweak any section or add further customizations!
